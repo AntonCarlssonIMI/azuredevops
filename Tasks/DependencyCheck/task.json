@@ -5,7 +5,9 @@
   "description": "Dependency Check is a Software Composition Analysis (SCA) tool that attempts to detect publicly disclosed vulnerabilities contained within a project's dependencies.",
   "helpMarkDown": "[More Information](https://github.com/dependency-check/azuredevops)",
   "category": "Build",
-  "visibility": [ "Build" ],
+  "visibility": [
+    "Build"
+  ],
   "author": "Dependency Check",
   "version": {
     "Major": 1,
@@ -99,7 +101,7 @@
       "defaultValue": "",
       "required": false,
       "helpMarkDown": "Report output directory. On-prem build agents can specify a local directory to override the default location. The default location is the $COMMON_TESTRESULTSDIRECTORY\\dependency-check directory."
-    },    
+    },
     {
       "name": "reportFilename",
       "type": "string",
@@ -196,6 +198,10 @@
       "argumentFormat": ""
     },
     "Node16": {
+      "target": "dependency-check-build-task.js",
+      "argumentFormat": ""
+    },
+    "Node20_1": {
       "target": "dependency-check-build-task.js",
       "argumentFormat": ""
     }
